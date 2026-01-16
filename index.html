@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" >
+    <title>Интернет-магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalog">
+    <div id="notifications"></div>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">OLI</div>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Поиск товаров...">
+                <button id="search-btn">Найти</button>
+            </div>
+            <div class="user-actions">
+                <a href="cart.html" title="Корзина">🛒</a>
+                <a href="lk.html" title="Личный кабинет">👤</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-layout">
+        <aside class="sidebar">
+            <h3>Категории</h3>
+            <div id="category-filters">
+                </div>
+
+            <h3>Стоимость</h3>
+            <div class="price-filter">
+                <label>От <input type="number" id="price-min" placeholder="0"></label>
+                <label>До <input type="number" id="price-max" placeholder="5000"></label>
+            </div>
+
+            <div class="discount-filter">
+                <label><input type="checkbox" id="discount-only"> Только товары со скидкой</label>
+            </div>
+
+            <button id="apply-filters" class="btn">Применить</button>
+        </aside>
+
+        <section class="catalog-section">
+            <div class="catalog-header">
+                <h2>Каталог</h2>
+                <select id="sort-order">
+                    <option value="rating_desc">По убыванию рейтинга</option>
+                    <option value="rating_asc">По возрастанию рейтинга</option>
+                    <option value="price_desc">По убыванию цены</option>
+                    <option value="price_asc">По возрастанию цены</option>
+                </select>
+            </div>
+            <div id="goods-grid" class="goods-grid">
+                </div>
+            <button id="load-more" class="btn btn-secondary">Загрузить ещё</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 OLI</p>
+            <p>Контакты: +7 (999) 000-00-00</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

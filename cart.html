@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Корзина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+    <div id="notifications"></div>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">OLI</div>
+            <div class="user-actions">
+                <a href="index.html" title="Каталог">🏠</a>
+                <a href="lk.html" title="Личный кабинет">👤</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Корзина</h2>
+        <div id="cart-grid" class="goods-grid">
+            </div>
+
+        <section class="order-form-section">
+            <h2>Оформление заказа</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <label>Имя</label>
+                    <input type="text" name="full_name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label>Адрес доставки</label>
+                    <input type="text" name="delivery_address" required>
+                </div>
+                <div class="form-group">
+                    <label>Дата доставки</label>
+                    <input type="date" name="delivery_date" required id="delivery-date">
+                </div>
+                <div class="form-group">
+                    <label>Время доставки</label>
+                    <select name="delivery_interval" required id="delivery-interval">
+                        <option value="08:00-12:00">08:00-12:00</option>
+                        <option value="12:00-14:00">12:00-14:00</option>
+                        <option value="14:00-18:00">14:00-18:00</option>
+                        <option value="18:00-22:00">18:00-22:00</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Комментарий</label>
+                    <textarea name="comment"></textarea>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label><input type="checkbox" name="subscribe"> Подписаться на рассылку</label>
+                </div>
+                
+                <div class="order-summary">
+                    <h3>Итоговая стоимость: <span id="total-price">0</span> ₽</h3>
+                    <small>(стоимость доставки: <span id="delivery-price">0</span> ₽)</small>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="reset" class="btn btn-secondary">Сбросить</button>
+                    <button type="submit" class="btn">Оформить</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 OLI</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
